@@ -1,0 +1,8 @@
+{
+  "name": "Copy of NE•OBANK - Фінтех Необанк України",
+  "description": "Сучасний український необанк з підтримкою IBAN, КЕП-квитанцій, Банками для накопичень, кешбеком, валютними картками та комуналкою.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
